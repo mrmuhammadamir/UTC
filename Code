@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muhammad Amir - Certified Digital Marketing Expert, AI Specialist, Google & Meta Ads Expert, and WordPress Developer. Professional services to grow your business online.">
+    <meta name="keywords" content="digital marketing, AI expert, Google Ads, Meta Ads, WordPress development, SEO, online marketing, remote services">
+    <meta name="author" content="Muhammad Amir">
+    <title>Muhammad Amir | Digital Marketing & AI Expert</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --accent-color: #3b82f6;
+            --text-color: #334155;
+            --light-bg: #f8fafc;
+            --white: #ffffff;
+            --gray: #64748b;
+            --dark-gray: #1e293b;
+            --success: #10b981;
+            --whatsapp: #25D366;
+            --facebook: #1877f2;
+            --instagram: #e4405f;
+            --linkedin: #0077b5;
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--white);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+        
+        .logo span {
+            color: var(--secondary-color);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 25px;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        nav ul li a:hover {
+            color: var(--primary-color);
+        }
+        
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-color);
+            bottom: -5px;
+            left: 0;
+            transition: var(--transition);
+        }
+        
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+        
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .whatsapp-header-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--whatsapp);
+            color: var(--white);
+            padding: 8px 15px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            font-size: 14px;
+        }
+        
+        .whatsapp-header-btn:hover {
+            background-color: #128C7E;
+            transform: translateY(-2px);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--text-color);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.9), rgba(30, 64, 175, 0.9)), url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3') center/cover no-repeat;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            color: var(--white);
+            text-align: center;
+            padding-top: 80px;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--white);
+            color: var(--primary-color);
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 5px;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: var(--white);
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--secondary-color);
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--dark-gray);
+            margin-bottom: 15px;
+        }
+        
+        .section-title p {
+            font-size: 1.1rem;
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        /* About Section */
+        .about {
+            background-color: var(--light-bg);
+        }
+        
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        
+        .about-image {
+            flex: 1;
+        }
+        
+        .about-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-text h3 {
+            font-size: 1.8rem;
+            color: var(--dark-gray);
+            margin-bottom: 20px;
+        }
+        
+        .about-text p {
+            margin-bottom: 20px;
+            color: var(--text-color);
+        }
+        
+        .certifications {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .cert-badge {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+        
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            text-align: center;
+            border-top: 4px solid var(--primary-color);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+        
+        .service-card h3 {
+            font-size: 1.5rem;
+            color: var(--dark-gray);
+            margin-bottom: 15px;
+        }
+        
+        .service-card p {
+            color: var(--gray);
+            margin-bottom: 20px;
+        }
+        
+        /* Service Detail Sections */
+        .service-detail {
+            padding: 80px 0;
+            background-color: var(--light-bg);
+        }
+        
+        .service-detail-content {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+        
+        .service-feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+        
+        .service-feature-icon {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-top: 5px;
+        }
+        
+        .service-feature-text h4 {
+            font-size: 1.3rem;
+            color: var(--dark-gray);
+            margin-bottom: 10px;
+        }
+        
+        .service-feature-text p {
+            color: var(--text-color);
+        }
+        
+        /* Portfolio Section */
+        .portfolio {
+            background-color: var(--white);
+        }
+        
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .portfolio-item {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+        
+        .portfolio-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .portfolio-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .portfolio-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .portfolio-item:hover .portfolio-image img {
+            transform: scale(1.1);
+        }
+        
+        .portfolio-info {
+            padding: 20px;
+            background-color: var(--white);
+        }
+        
+        .portfolio-info h3 {
+            font-size: 1.3rem;
+            color: var(--dark-gray);
+            margin-bottom: 10px;
+        }
+        
+        .portfolio-info p {
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        /* Certificates Section */
+        .certificates {
+            background-color: var(--light-bg);
+        }
+        
+        .certificates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .certificate-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+        
+        .certificate-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .certificate-image {
+            height: 200px;
+            overflow: hidden;
+            background-color: var(--light-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .certificate-image img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            transition: var(--transition);
+        }
+        
+        .certificate-card:hover .certificate-image img {
+            transform: scale(1.05);
+        }
+        
+        .certificate-info {
+            padding: 20px;
+        }
+        
+        .certificate-info h3 {
+            font-size: 1.3rem;
+            color: var(--dark-gray);
+            margin-bottom: 10px;
+        }
+        
+        .certificate-info p {
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+        
+        .certificate-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+        
+        .certificate-issuer {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--gray);
+            font-size: 0.85rem;
+        }
+        
+        .certificate-date {
+            color: var(--gray);
+            font-size: 0.85rem;
+        }
+        
+        .view-certificate {
+            display: inline-block;
+            margin-top: 15px;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        
+        .view-certificate:hover {
+            color: var(--secondary-color);
+        }
+        
+        /* Testimonials Section */
+        .testimonials {
+            background-color: var(--light-bg);
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '\f10d';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 2rem;
+            color: rgba(37, 99, 235, 0.1);
+        }
+        
+        .testimonial-text {
+            margin-bottom: 20px;
+            font-style: italic;
+            color: var(--text-color);
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .author-image {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+        
+        .author-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            font-size: 1rem;
+            color: var(--dark-gray);
+        }
+        
+        .author-info p {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+        
+        /* Contact Section */
+        .contact {
+            background-color: var(--white);
+        }
+        
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+        
+        .contact-icon {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-top: 5px;
+        }
+        
+        .contact-text h3 {
+            font-size: 1.2rem;
+            color: var(--dark-gray);
+            margin-bottom: 5px;
+        }
+        
+        .contact-text p {
+            color: var(--text-color);
+        }
+        
+        .contact-form {
+            background-color: var(--light-bg);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--dark-gray);
+            font-weight: 500;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: var(--transition);
+        }
+        
+        .form-control:focus {
+            border-color: var(--primary-color);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+        
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        /* Footer Styles */
+        footer {
+            background-color: var(--dark-gray);
+            color: var(--white);
+            padding: 70px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--primary-color);
+        }
+        
+        .footer-column p {
+            color: #ddd;
+            margin-bottom: 20px;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary-color);
+            padding-left: 5px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--white);
+            transition: var(--transition);
+        }
+        
+        .social-links a:hover {
+            transform: translateY(-3px);
+        }
+        
+        .social-links a.facebook:hover {
+            background-color: var(--facebook);
+        }
+        
+        .social-links a.instagram:hover {
+            background-color: var(--instagram);
+        }
+        
+        .social-links a.linkedin:hover {
+            background-color: var(--linkedin);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        /* WhatsApp Button */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background-color: var(--whatsapp);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+        }
+        
+        /* Remote Work Badge */
+        .remote-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--success);
+            color: var(--white);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-top: 10px;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .header-actions {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--white);
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            }
+            
+            nav ul.active {
+                display: flex;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            section {
+                padding: 60px 0;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .header-actions {
+                display: flex;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .services-grid,
+            .portfolio-grid,
+            .testimonials-grid,
+            .certificates-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .header-actions {
+                display: none;
+            }
+        }
+        
+        /* Page content visibility */
+        .page-content {
+            display: none;
+        }
+        
+        .page-content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">Muhammad <span>Amir</span></a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul id="mainMenu">
+                    <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#" class="nav-link" data-page="about">About</a></li>
+                    <li><a href="#" class="nav-link" data-page="services">Services</a></li>
+                    <li><a href="#" class="nav-link" data-page="certificates">Certificates</a></li>
+                    <li><a href="#" class="nav-link" data-page="portfolio">Portfolio</a></li>
+                    <li><a href="#" class="nav-link" data-page="testimonials">Testimonials</a></li>
+                    <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="https://wa.me/923038833019" class="whatsapp-header-btn" target="_blank">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <div id="home" class="page-content active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Digital Marketing & AI Expert</h1>
+                    <p>Helping businesses grow worldwide with certified expertise in digital marketing, AI solutions, Google & Meta Ads, and WordPress development</p>
+                    <div class="remote-badge">
+                        <i class="fas fa-globe"></i> Remote Worldwide
+                    </div>
+                    <a href="#" class="btn btn-primary" data-page="contact">Hire Me</a>
+                    <a href="#" class="btn" data-page="services">My Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Overview -->
+        <section class="services">
+            <div class="container">
+                <div class="section-title">
+                    <h2>My Expertise</h2>
+                    <p>I offer a comprehensive range of digital services to help your business thrive in the online landscape</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3>Digital Marketing</h3>
+                        <p>Strategic digital marketing solutions to increase your online presence and drive conversions</p>
+                        <a href="#" class="btn btn-primary" data-page="digital-marketing">Learn More</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>AI Solutions</h3>
+                        <p>Cutting-edge artificial intelligence solutions to automate and optimize your business processes</p>
+                        <a href="#" class="btn btn-primary" data-page="ai-solutions">Learn More</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-ad"></i>
+                        </div>
+                        <h3>Google & Meta Ads</h3>
+                        <p>Certified expertise in creating and managing high-converting advertising campaigns</p>
+                        <a href="#" class="btn btn-primary" data-page="google-meta-ads">Learn More</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fab fa-wordpress"></i>
+                        </div>
+                        <h3>WordPress Development</h3>
+                        <p>Custom WordPress websites that are fast, secure, and optimized for search engines</p>
+                        <a href="#" class="btn btn-primary" data-page="wordpress-development">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Page -->
+    <div id="about" class="page-content">
+        <section class="about">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About Me</h2>
+                    <p>Get to know me, my background, and my professional certifications</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="https://z-cdn-media.chatglm.cn/files/08650ed2-946b-446c-91c1-5d7aafff30ce_download.jpeg?auth_key=1789327101-e333702cf7204ebe9ebc22639313b9f6-0-cc4d54005cb9d3db962efe4bcdbce28a" alt="Muhammad Amir">
+                    </div>
+                    <div class="about-text">
+                        <h3>Your Digital Growth Partner</h3>
+                        <p>I'm Muhammad Amir, a certified professional with expertise in multiple digital domains. With years of experience in digital marketing, artificial intelligence, advertising, and web development, I help businesses establish a strong online presence and achieve their growth objectives.</p>
+                        <p>My approach combines technical knowledge with strategic thinking to deliver solutions that not only look great but also drive measurable results. I stay updated with the latest industry trends and technologies to ensure my clients always get cutting-edge solutions.</p>
+                        <p>Whether you're a small business looking to establish your online presence or a larger company seeking to optimize your digital strategies, I have the skills and experience to help you succeed.</p>
+                        <div class="remote-badge">
+                            <i class="fas fa-globe"></i> Available for Remote Work Worldwide
+                        </div>
+                        <div class="certifications">
+                            <span class="cert-badge">Digital Marketing Certified</span>
+                            <span class="cert-badge">AI Expert Certified</span>
+                            <span class="cert-badge">Google Ads Certified</span>
+                            <span class="cert-badge">Meta Ads Certified</span>
+                            <span class="cert-badge">WordPress Developer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Services Page -->
+    <div id="services" class="page-content">
+        <section class="services">
+            <div class="container">
+                <div class="section-title">
+                    <h2>My Services</h2>
+                    <p>Comprehensive digital solutions tailored to your business needs</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3>Digital Marketing</h3>
+                        <p>Strategic digital marketing solutions to increase your online presence and drive conversions</p>
+                        <a href="#" class="btn btn-primary" data-page="digital-marketing">Learn More</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>AI Solutions</h3>
+                        <p>Cutting-edge artificial intelligence solutions to automate and optimize your business processes</p>
+                        <a href="#" class="btn btn-primary" data-page="ai-solutions">Learn More</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-ad"></i>
+                        </div>
+                        <h3>Google & Meta Ads</h3>
+                        <p>Certified expertise in creating and managing high-converting advertising campaigns</p>
+                        <a href="#" class="btn btn-primary" data-page="google-meta-ads">Learn More</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fab fa-wordpress"></i>
+                        </div>
+                        <h3>WordPress Development</h3>
+                        <p>Custom WordPress websites that are fast, secure, and optimized for search engines</p>
+                        <a href="#" class="btn btn-primary" data-page="wordpress-development">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Certificates Page -->
+    <div id="certificates" class="page-content">
+        <section class="certificates">
+            <div class="container">
+                <div class="section-title">
+                    <h2>My Certifications</h2>
+                    <p>Professional certifications that validate my expertise in digital marketing, AI, and advertising</p>
+                </div>
+                <div class="certificates-grid">
+                    <div class="certificate-card">
+                        <div class="certificate-image">
+                            <img src="https://z-cdn-media.chatglm.cn/files/154234cd-ccfa-4b74-b365-0d362cb24751_Bage%20AI%20Essentials.jpg?auth_key=1789325832-da737fa857e44ce98d7a1c9ccc511a9e-0-ec542c577006dcc00d3d76d866034ac4" alt="Google AI Essentials Certificate">
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Google AI Essentials</h3>
+                            <p>Comprehensive certification covering AI fundamentals, productivity tools, responsible AI usage, and staying ahead of AI trends.</p>
+                            <div class="certificate-meta">
+                                <div class="certificate-issuer">
+                                    <i class="fab fa-google"></i> Google & Coursera
+                                </div>
+                                <div class="certificate-date">Sep 13, 2025</div>
+                            </div>
+                            <a href="https://coursera.org/verify/specialization/HRKXSID1A5K4" class="view-certificate" target="_blank">View Certificate <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="certificate-card">
+                        <div class="certificate-image">
+                            <img src="https://z-cdn-media.chatglm.cn/files/fd0a0e8d-1325-4c5d-ab4b-c90140c8b474_Bage%20AI%20Prompt.png?auth_key=1789325832-ef35b48d8ff04626bc29b53482802af3-0-fa39f8e0479d9942ba0cd55f25ed019d" alt="Google Prompting Essentials Certificate">
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Google Prompting Essentials</h3>
+                            <p>Specialized certification in AI prompting techniques for everyday work tasks, data analysis, and creative applications.</p>
+                            <div class="certificate-meta">
+                                <div class="certificate-issuer">
+                                    <i class="fab fa-google"></i> Google & Coursera
+                                </div>
+                                <div class="certificate-date">Aug 14, 2025</div>
+                            </div>
+                            <a href="https://coursera.org/verify/specialization/SMGNUPOCSKA3" class="view-certificate" target="_blank">View Certificate <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="certificate-card">
+                        <div class="certificate-image">
+                            <img src="https://z-cdn-media.chatglm.cn/files/bdc156c9-d807-4795-a0a7-8fe19548a8ba_Bage%20Marketing.jpg?auth_key=1789325832-1f5696da86434dd186a61872030b4f15-0-b162bf0b4443c5fd76a74f1bc9099c92" alt="Google Digital Marketing Certificate">
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Google Digital Marketing & E-commerce</h3>
+                            <p>Professional certification in digital marketing strategies, e-commerce best practices, and online customer acquisition.</p>
+                            <div class="certificate-meta">
+                                <div class="certificate-issuer">
+                                    <i class="fab fa-google"></i> Google & Coursera
+                                </div>
+                                <div class="certificate-date">Certificate of Completion</div>
+                            </div>
+                            <a href="#" class="view-certificate">View Certificate <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="certificate-card">
+                        <div class="certificate-image">
+                            <img src="https://z-cdn-media.chatglm.cn/files/1e2ac0d1-6fbb-4111-8b52-9ceb793e3c0a_Digixcel%20CER.jpg?auth_key=1789325832-b7b5c96dfc22422a9970667d07800c60-0-2e607a065b5a0015dc5b0b74a0b676cc4" alt="Social Media Marketing Certificate">
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Social Media Marketing</h3>
+                            <p>Specialized certification in social media marketing strategies, content creation, and audience engagement techniques.</p>
+                            <div class="certificate-meta">
+                                <div class="certificate-issuer">
+                                    <i class="fas fa-graduation-cap"></i> Digixcel Marketing
+                                </div>
+                                <div class="certificate-date">July 31, 2025</div>
+                            </div>
+                            <a href="http://www.digixcellmarketing.com" class="view-certificate" target="_blank">View Certificate <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="certificate-card">
+                        <div class="certificate-image">
+                            <img src="https://via.placeholder.com/300x200?text=Facebook+Ads+Certificate" alt="Facebook Ads Certificate">
+                        </div>
+                        <div class="certificate-info">
+                            <h3>Facebook Ads Course</h3>
+                            <p>Comprehensive certification in Facebook advertising strategies, campaign optimization, and audience targeting.</p>
+                            <div class="certificate-meta">
+                                <div class="certificate-issuer">
+                                    <i class="fab fa-facebook"></i> Innovista Learn Easy
+                                </div>
+                                <div class="certificate-date">July 29, 2025</div>
+                            </div>
+                            <a href="#" class="view-certificate">View Certificate <i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Digital Marketing Service Page -->
+    <div id="digital-marketing" class="page-content">
+        <section class="service-detail">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Digital Marketing Services</h2>
+                    <p>Strategic digital marketing solutions to increase your online presence and drive conversions</p>
+                </div>
+                <div class="service-detail-content">
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Search Engine Optimization (SEO)</h4>
+                            <p>Improve your website's visibility on search engines with proven SEO strategies. From keyword research to technical optimization, I'll help you rank higher and attract organic traffic.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Email Marketing</h4>
+                            <p>Build and nurture customer relationships with targeted email campaigns. I'll help you create compelling content, segment your audience, and automate your email marketing for maximum ROI.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Social Media Marketing</h4>
+                            <p>Engage with your audience on the platforms where they spend their time. I'll develop a social media strategy that builds brand awareness, fosters community, and drives conversions.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Analytics & Reporting</h4>
+                            <p>Make data-driven decisions with comprehensive analytics and reporting. I'll track key performance indicators, measure campaign effectiveness, and provide actionable insights.</p>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 50px;">
+                    <div class="remote-badge">
+                        <i class="fas fa-globe"></i> Available for Remote Work Worldwide
+                    </div>
+                    <a href="#" class="btn btn-primary" data-page="contact" style="margin-top: 15px;">Get Started</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- AI Solutions Service Page -->
+    <div id="ai-solutions" class="page-content">
+        <section class="service-detail">
+            <div class="container">
+                <div class="section-title">
+                    <h2>AI Solutions</h2>
+                    <p>Cutting-edge artificial intelligence solutions to automate and optimize your business processes</p>
+                </div>
+                <div class="service-detail-content">
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>AI Strategy Consulting</h4>
+                            <p>Develop a comprehensive AI strategy tailored to your business goals. I'll help you identify opportunities for AI implementation and create a roadmap for successful adoption.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Chatbot Development</h4>
+                            <p>Enhance customer service with intelligent chatbots. I'll design and implement conversational AI solutions that provide instant support, qualify leads, and improve user experience.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-filter"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Predictive Analytics</h4>
+                            <p>Anticipate future trends and make proactive decisions with predictive analytics. I'll help you leverage machine learning to forecast outcomes and optimize your strategies.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Process Automation</h4>
+                            <p>Streamline operations with AI-powered automation. I'll identify repetitive tasks that can be automated, implement solutions, and train your team for a smooth transition.</p>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 50px;">
+                    <div class="remote-badge">
+                        <i class="fas fa-globe"></i> Available for Remote Work Worldwide
+                    </div>
+                    <a href="#" class="btn btn-primary" data-page="contact" style="margin-top: 15px;">Get Started</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Google & Meta Ads Service Page -->
+    <div id="google-meta-ads" class="page-content">
+        <section class="service-detail">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Google & Meta Ads Services</h2>
+                    <p>Certified expertise in creating and managing high-converting advertising campaigns</p>
+                </div>
+                <div class="service-detail-content">
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fab fa-google"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Google Ads Management</h4>
+                            <p>Maximize your ROI with expertly managed Google Ads campaigns. From search and display to YouTube and shopping ads, I'll create targeted campaigns that reach your ideal customers.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fab fa-facebook"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Meta Ads Management</h4>
+                            <p>Connect with your audience on Facebook and Instagram with strategic ad campaigns. I'll handle everything from audience targeting to creative development and ongoing optimization.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Audience Targeting</h4>
+                            <p>Reach the right people at the right time with advanced audience targeting strategies. I'll help you identify and segment your audience for maximum campaign effectiveness.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Conversion Optimization</h4>
+                            <p>Turn more clicks into customers with conversion-focused strategies. I'll optimize your landing pages, ad copy, and bidding strategies to improve your conversion rates.</p>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 50px;">
+                    <div class="remote-badge">
+                        <i class="fas fa-globe"></i> Available for Remote Work Worldwide
+                    </div>
+                    <a href="#" class="btn btn-primary" data-page="contact" style="margin-top: 15px;">Get Started</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- WordPress Development Service Page -->
+    <div id="wordpress-development" class="page-content">
+        <section class="service-detail">
+            <div class="container">
+                <div class="section-title">
+                    <h2>WordPress Development Services</h2>
+                    <p>Custom WordPress websites that are fast, secure, and optimized for search engines</p>
+                </div>
+                <div class="service-detail-content">
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Custom Website Development</h4>
+                            <p>Stand out with a custom WordPress website tailored to your brand and business needs. I'll create a unique design that reflects your identity and engages your audience.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>E-commerce Solutions</h4>
+                            <p>Launch or enhance your online store with WooCommerce development. I'll build a secure, user-friendly e-commerce platform that drives sales and provides a seamless shopping experience.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Performance Optimization</h4>
+                            <p>Improve your website's speed and user experience with performance optimization. I'll implement best practices for fast loading times, smooth interactions, and better search rankings.</p>
+                        </div>
+                    </div>
+                    <div class="service-feature">
+                        <div class="service-feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="service-feature-text">
+                            <h4>Security & Maintenance</h4>
+                            <p>Protect your website with comprehensive security measures and regular maintenance. I'll implement security best practices, perform updates, and ensure your site remains secure and up-to-date.</p>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 50px;">
+                    <div class="remote-badge">
+                        <i class="fas fa-globe"></i> Available for Remote Work Worldwide
+                    </div>
+                    <a href="#" class="btn btn-primary" data-page="contact" style="margin-top: 15px;">Get Started</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Portfolio Page -->
+    <div id="portfolio" class="page-content">
+        <section class="portfolio">
+            <div class="container">
+                <div class="section-title">
+                    <h2>My Portfolio</h2>
+                    <p>Explore some of my recent projects and success stories</p>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3" alt="E-commerce Website">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>E-commerce Website</h3>
+                            <p>A custom WordPress e-commerce solution that increased online sales by 45%</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3" alt="Google Ads Campaign">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Google Ads Campaign</h3>
+                            <p>A comprehensive advertising strategy that reduced cost per acquisition by 30%</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3" alt="AI Chatbot">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>AI Customer Service Chatbot</h3>
+                            <p>Custom AI solution that improved customer satisfaction and reduced support costs</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3" alt="SEO Campaign">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>SEO Campaign</h3>
+                            <p>Strategic SEO implementation that resulted in top 3 rankings for key terms</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3" alt="Social Media Marketing">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Social Media Marketing</h3>
+                            <p>Comprehensive social strategy that grew engagement by 120% in 6 months</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?ixlib=rb-4.0.3" alt="Business Website">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Corporate Website Redesign</h3>
+                            <p>Complete website overhaul that improved conversion rate by 65%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Testimonials Page -->
+    <div id="testimonials" class="page-content">
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Client Testimonials</h2>
+                    <p>What my clients say about working with me</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Muhammad helped us completely transform our online presence. His expertise in digital marketing and WordPress development resulted in a 200% increase in organic traffic within just six months.</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3" alt="Sarah Johnson">
+                            </div>
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>CEO, TechStart Inc.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Working with Muhammad on our Google Ads campaign was a game-changer. He not only improved our ROI but also provided insights that helped us understand our customers better.</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3" alt="Michael Chen">
+                            </div>
+                            <div class="author-info">
+                                <h4>Michael Chen</h4>
+                                <p>Marketing Director, RetailPro</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-text">Muhammad's AI solutions streamlined our customer service operations, reducing response times by 70% and improving customer satisfaction scores significantly.</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3" alt="Emma Rodriguez">
+                            </div>
+                            <div class="author-info">
+                                <h4>Emma Rodriguez</h4>
+                                <p>Operations Manager, ServiceFirst</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact" class="page-content">
+        <section class="contact">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Get In Touch</h2>
+                    <p>Have a project in mind? Let's discuss how I can help you achieve your goals</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Location</h3>
+                                <p>Remote Worldwide</p>
+                                <div class="remote-badge">
+                                    <i class="fas fa-globe"></i> Available for Remote Work
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Phone</h3>
+                                <p><a href="tel:+923038833019">+92 303 8833019</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>Email</h3>
+                                <p><a href="mailto:Markivnus@gmail.com">Markivnus@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h3>WhatsApp</h3>
+                                <p><a href="https://wa.me/923038833019">+92 303 8833019</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" class="form-control" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About Me</h3>
+                    <p>Certified digital marketing expert, AI specialist, Google & Meta Ads expert, and WordPress developer dedicated to helping businesses grow online.</p>
+                    <div class="remote-badge" style="display: inline-flex; margin-top: 10px;">
+                        <i class="fas fa-globe"></i> Remote Worldwide
+                    </div>
+                    <div class="social-links">
+                        <a href="https://web.facebook.com/MuhammadAmirA2H" class="facebook" target="_blank" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://web.instagram.com/markivnus" class="instagram" target="_blank" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/muhammad-amir-63024726b/" class="linkedin" target="_blank" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-page="digital-marketing">Digital Marketing</a></li>
+                        <li><a href="#" data-page="ai-solutions">AI Solutions</a></li>
+                        <li><a href="#" data-page="google-meta-ads">Google & Meta Ads</a></li>
+                        <li><a href="#" data-page="wordpress-development">WordPress Development</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" data-page="home">Home</a></li>
+                        <li><a href="#" data-page="about">About Me</a></li>
+                        <li><a href="#" data-page="certificates">Certificates</a></li>
+                        <li><a href="#" data-page="portfolio">Portfolio</a></li>
+                        <li><a href="#" data-page="testimonials">Testimonials</a></li>
+                        <li><a href="#" data-page="contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-globe"></i> Remote Worldwide</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+923038833019">+92 303 8833019</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:Markivnus@gmail.com">Markivnus@gmail.com</a></li>
+                        <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/923038833019">WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Muhammad Amir. All Rights Reserved. | Available for Remote Work Worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/923038833019" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainMenu = document.getElementById('mainMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mainMenu.classList.toggle('active');
+        });
+        
+        // Page navigation
+        const navLinks = document.querySelectorAll('.nav-link');
+        const pageContents = document.querySelectorAll('.page-content');
+        const footerLinks = document.querySelectorAll('.footer-links a[data-page]');
+        const serviceLinks = document.querySelectorAll('.service-card a[data-page]');
+        const heroLinks = document.querySelectorAll('.hero-content a[data-page]');
+        
+        function showPage(pageId) {
+            // Hide all pages
+            pageContents.forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page
+            const selectedPage = document.getElementById(pageId);
+            if (selectedPage) {
+                selectedPage.classList.add('active');
+            }
+            
+            // Update active nav link
+            navLinks.forEach(link => {
+                if (link.getAttribute('data-page') === pageId) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+            
+            // Close mobile menu
+            mainMenu.classList.remove('active');
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+        
+        // Add click event to nav links
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const pageId = link.getAttribute('data-page');
+                showPage(pageId);
+            });
+        });
+        
+        // Add click event to footer links
+        footerLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const pageId = link.getAttribute('data-page');
+                showPage(pageId);
+            });
+        });
+        
+        // Add click event to service links
+        serviceLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const pageId = link.getAttribute('data-page');
+                showPage(pageId);
+            });
+        });
+        
+        // Add click event to hero links
+        heroLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const pageId = link.getAttribute('data-page');
+                showPage(pageId);
+            });
+        });
+        
+        // Contact form submission
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const subject = document.getElementById('subject').value;
+            const message = document.getElementById('message').value;
+            
+            // Here you would normally send the form data to a server
+            // For this example, we'll just show a success message
+            alert(`Thank you, ${name}! Your message has been sent. I'll get back to you soon at ${email}.`);
+            
+            // Reset form
+            contactForm.reset();
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>  
+</body>
+</html>
